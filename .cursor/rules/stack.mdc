@@ -1,0 +1,11 @@
+---
+description: UI stack is Vite, React 19, Tailwind, and shadcn. Bootstrap is retired.
+alwaysApply: true
+---
+
+# Stack
+
+- Build with Vite. Do not replace Vite.
+- UI is React 19, Tailwind CSS, and shadcn/ui.
+- Bootstrap 5 and Bootstrap 6 are retired. Do not suggest or add them.
+- Comment descriptions on functions. Keep functions small.
